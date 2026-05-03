@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMF Reserve Facility – H.nijboer | Private App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="appContainer">
+    <div id="loginSection" class="login-box">
+        <div class="imf-header" style="border-bottom: none; padding-bottom: 0;">
+            <div class="imf-logo">IMF<span>Private Access</span></div>
+            <p style="color: #64748b; margin-top: 12px; font-weight: 500;">Secure Facility – Legal Owner Authentication</p>
+        </div>
+        <h2 style="text-align: center;">Authorized Access Only</h2>
+        <p style="margin-bottom: 32px; color: #475569; text-align: center; line-height: 1.5;">Enter credentials to view the unwithdrawable funding reserve.<br><strong>Legal owner verification required.</strong></p>
+
+        <div class="input-group">
+            <label>Full Legal Name</label>
+            <input type="text" id="loginName" placeholder="H. Nijboer" value="">
+        </div>
+        <div class="input-group">
+            <label>Passcode</label>
+            <input type="password" id="loginPasscode" placeholder="••••••">
+        </div>
+        <button id="loginBtn">Verify & Access Reserve</button>
+        <div id="loginError" class="error"></div>
+        <div class="footer-note" style="margin-top: 32px;">
+            Private app · Simulated IMF facility · Unwithdrawable by design
+        </div>
+    </div>
+
+    <div id="mainSection" class="main-app hidden">
+        <div class="imf-header">
+            <div class="imf-logo">INTERNATIONAL MONETARY FUND<span>SDR</span></div>
+            <p style="color: #475569; margin-top: 8px; font-weight: 500;">Special Drawing Rights Department</p>
+        </div>
+
+        <h2 style="text-align: center; font-size: 20px;">IMF Special Drawing Rights – Allocated Fund</h2>
+        <p style="text-align: center; color: #64748b; margin-bottom: 16px; font-weight: 500;">Non‑Withdrawable Stability Reserve</p>
+
+        <div class="legal-owner" id="legalOwnerDisplay">
+            👑 LEGAL OWNER: H.NIJBOER 👑
+        </div>
+
+        <div class="fund-card">
+            <div style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #64748b;">Permanent Capital Base</div>
+            <div class="amount" id="fundAmountDisplay">€180.012.789</div>
+            <div class="badge">
+                <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path></svg>
+                IRREVOCABLE & NON-WITHDRAWABLE
+            </div>
+            <div style="margin-top: 16px; font-size: 12px; font-weight: 600; color: #475569;">UNWITHDRAWABLE BALANCE — NO TRANSFER MECHANISM EXISTS</div>
+            <div style="margin-top: 8px; font-size: 11px; color: #64748b; font-family: 'JetBrains Mono', monospace;">◉ Registered to legal owner: H.nijboer</div>
+        </div>
+
+        <div class="grid-info">
+            <span>Project ID</span>
+            <span class="project-id">IMF‑SDR‑EU‑2025‑HN</span>
+        </div>
+        <div class="grid-info">
+            <span>Legal Owner</span>
+            <span><strong style="color: #0f172a;">H. Nijboer</strong> (Verified)</span>
+        </div>
+        <div class="grid-info">
+            <span>Instrument</span>
+            <span style="font-weight: 500;">Reserve Tranche Position (RTP)</span>
+        </div>
+        <div class="grid-info">
+            <span>Allocation Date</span>
+            <span style="font-weight: 500;">2025-04-30</span>
+        </div>
+        <div class="grid-info">
+            <span>Status</span>
+            <span style="color: #15803d; font-weight: 600; display: flex; align-items: center; gap: 6px;">
+                <svg width="8" height="8" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" fill="#15803d"/></svg>
+                Immutable Reserve
+            </span>
+        </div>
+
+        <hr>
+
+        <div class="disclaimer">
+            ⚠️ <strong>LEGAL DISCLAIMER</strong><br>
+            This is a simulation / private application. The funds displayed (€180.012.789) are <strong>non-withdrawable by design</strong>.
+            No interface, API, or administrative function can transfer, withdraw, or reduce this balance.
+            The legal owner recorded is <strong>H.nijboer</strong>. This is a simulated IMF funding page for demonstration purposes only.
+        </div>
+
+        <div class="footer-note">
+            🔒 Private Facility · Read‑only access · Immutable ledger
+        </div>
+
+        <div style="margin-top: 32px; text-align: center;">
+            <button id="logoutBtn" style="width: auto; padding: 10px 32px;">Secure Logout</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
